@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+#
+# Organization-wide CodeRabbit defaults for github.com/unisic.
+#
+# Applies to every repository that has no .coderabbit.yaml of its own.
+# A repository that does have one should start it with `inheritance: true`,
+# or it drops everything below and falls back to schema defaults.
+#
+# Landmine: a repository using THIS file does not read its own AGENTS.md /
+# CLAUDE.md as review guidelines (they come from this repository instead).
+# Every repository with its own guideline files therefore carries a
+# .coderabbit.yaml with at least `inheritance: true`.
+#
+# Reference: https://docs.coderabbit.ai/reference/configuration
+# Central config: https://docs.coderabbit.ai/configuration/central-configuration
+
+language: en-US
+
+reviews:
+  profile: chill
+  poem: false
+  in_progress_fortune: false
+  auto_review:
+    enabled: true
+    drafts: false
+    # Default is the default branch only; this also reviews stacked PRs.
+    base_branches:
+      - ".*"
+
+chat:
+  art: false
